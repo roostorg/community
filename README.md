@@ -39,9 +39,9 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/caidanw" title="caidanw"><img src="https://avatars.githubusercontent.com/u/9907093?s=96" alt="caidanw" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/samidh" title="samidh"><img src="https://avatars.githubusercontent.com/u/1054939?s=96" alt="samidh" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/EXBreder" title="EXBreder"><img src="https://avatars.githubusercontent.com/u/241321?s=96" alt="EXBreder" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/emma-green" title="emma-green"><img src="https://avatars.githubusercontent.com/u/32077611?s=96" alt="emma-green" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/jess-upscrolled" title="jess-upscrolled"><img src="https://avatars.githubusercontent.com/u/266723494?s=96" alt="jess-upscrolled" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/dom-notion" title="dom-notion"><img src="https://avatars.githubusercontent.com/u/211577039?s=96" alt="dom-notion" width="48" height="48" loading="lazy"></a>
-<a href="https://github.com/emma-green" title="emma-green"><img src="https://avatars.githubusercontent.com/u/32077611?s=96" alt="emma-green" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/marielleroost" title="marielleroost"><img src="https://avatars.githubusercontent.com/u/212437190?s=96" alt="marielleroost" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/sunilatlas" title="sunilatlas"><img src="https://avatars.githubusercontent.com/u/197741678?s=96" alt="sunilatlas" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/bealsbe" title="bealsbe"><img src="https://avatars.githubusercontent.com/u/32177631?s=96" alt="bealsbe" width="48" height="48" loading="lazy"></a>
@@ -52,6 +52,7 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/elijaharita" title="elijaharita"><img src="https://avatars.githubusercontent.com/u/16554889?s=96" alt="elijaharita" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/elizabethmdaly" title="elizabethmdaly"><img src="https://avatars.githubusercontent.com/u/85226478?s=96" alt="elizabethmdaly" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/madheesunp" title="madheesunp"><img src="https://avatars.githubusercontent.com/u/91032469?s=96" alt="madheesunp" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/mahsayedsalem" title="mahsayedsalem"><img src="https://avatars.githubusercontent.com/u/11839520?s=96" alt="mahsayedsalem" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/rashmiraghunandan" title="rashmiraghunandan"><img src="https://avatars.githubusercontent.com/u/110005767?s=96" alt="rashmiraghunandan" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/sahilx13" title="sahilx13"><img src="https://avatars.githubusercontent.com/u/10789131?s=96" alt="sahilx13" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/vedarolap" title="vedarolap"><img src="https://avatars.githubusercontent.com/u/304927126?s=96" alt="vedarolap" width="48" height="48" loading="lazy"></a>
@@ -61,9 +62,9 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/bmuenzenmeyer" title="bmuenzenmeyer"><img src="https://avatars.githubusercontent.com/u/298435?s=96" alt="bmuenzenmeyer" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/jordan-s-ren" title="jordan-s-ren"><img src="https://avatars.githubusercontent.com/u/165215928?s=96" alt="jordan-s-ren" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mac-df" title="mac-df"><img src="https://avatars.githubusercontent.com/u/203374142?s=96" alt="mac-df" width="48" height="48" loading="lazy"></a>
-<a href="https://github.com/mahsayedsalem" title="mahsayedsalem"><img src="https://avatars.githubusercontent.com/u/11839520?s=96" alt="mahsayedsalem" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/marshallho" title="marshallho"><img src="https://avatars.githubusercontent.com/u/52889064?s=96" alt="marshallho" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mnagired" title="mnagired"><img src="https://avatars.githubusercontent.com/u/65432909?s=96" alt="mnagired" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/mrinaalr" title="mrinaalr"><img src="https://avatars.githubusercontent.com/u/19921416?s=96" alt="mrinaalr" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/rpwr021" title="rpwr021"><img src="https://avatars.githubusercontent.com/u/3125402?s=96" alt="rpwr021" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/samuelralak" title="samuelralak"><img src="https://avatars.githubusercontent.com/u/4476552?s=96" alt="samuelralak" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/SemTiOne" title="SemTiOne"><img src="https://avatars.githubusercontent.com/u/217018617?s=96" alt="SemTiOne" width="48" height="48" loading="lazy"></a>
@@ -95,9 +96,9 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/ludovic-openai" title="ludovic-openai"><img src="https://avatars.githubusercontent.com/u/210554871?s=96" alt="ludovic-openai" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/maarkN" title="maarkN"><img src="https://avatars.githubusercontent.com/u/42713616?s=96" alt="maarkN" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mah1104ahm" title="mah1104ahm"><img src="https://avatars.githubusercontent.com/u/281591291?s=96" alt="mah1104ahm" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/meg-huggingface" title="meg-huggingface"><img src="https://avatars.githubusercontent.com/u/90473723?s=96" alt="meg-huggingface" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mehan" title="mehan"><img src="https://avatars.githubusercontent.com/u/1390212?s=96" alt="mehan" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/momolly1024" title="momolly1024"><img src="https://avatars.githubusercontent.com/u/61406208?s=96" alt="momolly1024" width="48" height="48" loading="lazy"></a>
-<a href="https://github.com/mrinaalr" title="mrinaalr"><img src="https://avatars.githubusercontent.com/u/19921416?s=96" alt="mrinaalr" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/NopeCharon" title="NopeCharon"><img src="https://avatars.githubusercontent.com/u/115794254?s=96" alt="NopeCharon" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/opencolin" title="opencolin"><img src="https://avatars.githubusercontent.com/u/2701548?s=96" alt="opencolin" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/padolsey" title="padolsey"><img src="https://avatars.githubusercontent.com/u/59852?s=96" alt="padolsey" width="48" height="48" loading="lazy"></a>
