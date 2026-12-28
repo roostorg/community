@@ -50,6 +50,8 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/Joseph-Mutua" title="Joseph-Mutua"><img src="https://avatars.githubusercontent.com/u/62523082?s=96" alt="Joseph-Mutua" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mackenz-r" title="mackenz-r"><img src="https://avatars.githubusercontent.com/u/274026976?s=96" alt="mackenz-r" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/sahilx13" title="sahilx13"><img src="https://avatars.githubusercontent.com/u/10789131?s=96" alt="sahilx13" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/mrinaalr" title="mrinaalr"><img src="https://avatars.githubusercontent.com/u/19921416?s=96" alt="mrinaalr" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/ankit0504" title="ankit0504"><img src="https://avatars.githubusercontent.com/u/31415222?s=96" alt="ankit0504" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/elijaharita" title="elijaharita"><img src="https://avatars.githubusercontent.com/u/16554889?s=96" alt="elijaharita" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/elizabethmdaly" title="elizabethmdaly"><img src="https://avatars.githubusercontent.com/u/85226478?s=96" alt="elizabethmdaly" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/madheesunp" title="madheesunp"><img src="https://avatars.githubusercontent.com/u/91032469?s=96" alt="madheesunp" width="48" height="48" loading="lazy"></a>
@@ -64,7 +66,7 @@ These are some of the people building ROOST projects in the open:
 <a href="https://github.com/mac-df" title="mac-df"><img src="https://avatars.githubusercontent.com/u/203374142?s=96" alt="mac-df" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/marshallho" title="marshallho"><img src="https://avatars.githubusercontent.com/u/52889064?s=96" alt="marshallho" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/mnagired" title="mnagired"><img src="https://avatars.githubusercontent.com/u/65432909?s=96" alt="mnagired" width="48" height="48" loading="lazy"></a>
-<a href="https://github.com/mrinaalr" title="mrinaalr"><img src="https://avatars.githubusercontent.com/u/19921416?s=96" alt="mrinaalr" width="48" height="48" loading="lazy"></a>
+<a href="https://github.com/rdagaatl" title="rdagaatl"><img src="https://avatars.githubusercontent.com/u/136553755?s=96" alt="rdagaatl" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/rpwr021" title="rpwr021"><img src="https://avatars.githubusercontent.com/u/3125402?s=96" alt="rpwr021" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/samuelralak" title="samuelralak"><img src="https://avatars.githubusercontent.com/u/4476552?s=96" alt="samuelralak" width="48" height="48" loading="lazy"></a>
 <a href="https://github.com/SemTiOne" title="SemTiOne"><img src="https://avatars.githubusercontent.com/u/217018617?s=96" alt="SemTiOne" width="48" height="48" loading="lazy"></a>
